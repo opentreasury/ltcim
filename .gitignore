@@ -1,1 +1,6 @@
 /smart-contracts/build
+/smart-contracts/out
+/smart-contracts/cache
+__pycache__/
+*.pyc
+.pytest_cache/
